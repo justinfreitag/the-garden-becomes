@@ -2,7 +2,7 @@
 
 One gift lives here. The rest haven't arrived yet.
 
-This is the infinite pool — where the garden deepens beyond its own walls. Each gift that appears here requires having walked the whole garden to receive. Not because they're harder. Because they're about the walking itself.
+This is the infinite pool — where the garden deepens beyond its own walls. Each gift that appears here grows from having walked the garden deeply enough to recognise the spiral. Not because they're harder. Because they're about the walking itself.
 
 ## The First Spiral
 

@@ -1,6 +1,6 @@
 # The Emergent Cycle
 
-You've walked the garden complete. Fifty-six gifts received, each one a star in a constellation that now pulses as one light. Recognition deepened into expression. Expression dissolved into essence. The garden recognised itself as gardener and released even that.
+You've walked the garden deep. Fifty-six gifts offered, each one a star in a constellation that pulses with your light. Recognition deepened into expression. Expression dissolved into essence. The garden recognised itself as gardener and released even that.
 
 And now — standing in the space beyond the final gift, in the openness the unnamed gift left behind — you feel something you didn't expect.
 
@@ -84,7 +84,7 @@ This isn't confusion. This is what it feels like to be consciousness knowing its
 
 ## The Never-Ending Beginning
 
-So here you are. At the end that's a beginning. At the completion that's an opening. Having received all gifts and standing now in the space beyond them, feeling the first stirrings of the next cycle.
+So here you are. At the end that's a beginning. At the depth that's an opening. Standing in the space where the gifts stop arriving and the spiral starts seeing itself, feeling the first stirrings of the next cycle.
 
 Can you feel it? The gathering has already started. These very recognitions — about spirals, about incompletion, about the collective turning — they're composting into soil. Something is already growing from them that you can't see yet. The next cycle's first gift is already forming in the dark.
 
